@@ -9,7 +9,6 @@ import "./globals.css"
 export const metadata: Metadata = {
   title: "Se beber não coma",
   description: "Organize seus restaurantes e deixe a roleta decidir onde ir",
-  generator: "v0.app",
 }
 
 export default function RootLayout({
